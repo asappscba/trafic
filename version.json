@@ -1,7 +1,7 @@
 {
-    "version":  "0.7.1",
-    "code":  14,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.7.1/trafic-0.7.1.apk",
-    "sha256":  "0dc74da932672b5895fab568596140aea70a0151cacff9f0b56f5c52b513bf22",
-    "notes":  "Dos botones flotantes abajo, mapa más fluido, eventos por distancia con filtro de 50 km, fichas y encabezado de colores, botones para eliminar y dar de baja, volumen de la alarma independiente del celu, avisos si la alarma está apagada o limitada, y alertas con tus avisos pasados 10 minutos."
+    "version":  "0.8.0",
+    "code":  15,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.8.0/trafic-0.8.0.apk",
+    "sha256":  "025b0c8376fd4e4209693e7162ba3a0bf928f1f5acbb2da9c4a75f236dbb41d8",
+    "notes":  "Nuevo: compartí un lugar desde Google Maps con Trafic App y te muestra la ruta con los controles que hay en el camino, y un botón para ir con Google Maps."
 }
