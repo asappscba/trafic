@@ -1,7 +1,7 @@
 {
-    "version":  "0.9.1",
-    "code":  19,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.9.1/trafic-0.9.1.apk",
-    "sha256":  "4899296a6a320fb13a6a0faaf16180d731ba977ac0dc4a85a71d192b12f21b30",
-    "notes":  "Nuevo logo: el pin con alerta como ícono de la app."
+    "version":  "0.9.2",
+    "code":  20,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.9.2/trafic-0.9.2.apk",
+    "sha256":  "67a926f6b9bbdc4cb5ab95dacb3fa6e1cc01ea7a92267bfd165b2276414adf7e",
+    "notes":  "Nueva pantalla de prueba para el botón Bluetooth (Configuración \u003e Seguridad), para ver qué tecla manda el disparador."
 }
