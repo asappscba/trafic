@@ -1,7 +1,7 @@
 {
-    "version":  "0.4.1",
-    "code":  7,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.4.1/trafic-0.4.1.apk",
-    "sha256":  "67e26552a8e6857dc1b19e1e3adb79c6f40c900e149a4ee303add9b4f1efe4d8",
-    "notes":  "Nuevo: tres lupas de zoom (chica, mediana y grande), botón de auto para centrar el mapa, y la huella ahora se pide solo al abrir la app de cero."
+    "version":  "0.5.0",
+    "code":  9,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.5.0/trafic-0.5.0.apk",
+    "sha256":  "8721e7df2d5d4f98c086f04d3420731b8678019d1259d106ee7e76d454c5c6d1",
+    "notes":  "Novedades: avisar sin foto de un toque, eventos a menos de 100 m se unen, sumar fotos a un evento, corregir la ubicación a mano (hasta 60 m), aviso de eventos por confirmar, ubicación obligatoria, actividad de las últimas 48 horas y panel de administración."
 }
