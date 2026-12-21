@@ -1,7 +1,7 @@
 {
-    "version":  "0.9.0",
-    "code":  18,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.9.0/trafic-0.9.0.apk",
-    "sha256":  "0c882aa0e0b32e9abc93e695190cfe8c5fc0aca3c262c22a796a6233374a8184",
-    "notes":  "Nuevo rol de informante: publica sin foto desde cualquier lugar, con lugares guardados, nota libre y botón LIBRE para sacar varios eventos de una."
+    "version":  "0.9.1",
+    "code":  19,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.9.1/trafic-0.9.1.apk",
+    "sha256":  "4899296a6a320fb13a6a0faaf16180d731ba977ac0dc4a85a71d192b12f21b30",
+    "notes":  "Nuevo logo: el pin con alerta como ícono de la app."
 }
