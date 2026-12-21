@@ -1,7 +1,7 @@
 {
-    "version":  "0.5.1",
-    "code":  10,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.5.1/trafic-0.5.1.apk",
-    "sha256":  "8a1e951c5777e2ed620216f03638a586cf771498e53bb231472f199dd818811c",
-    "notes":  "Las fotos de un evento van en un carrusel arriba (doble toque para ampliar), el evento tiene botón para cerrar y al publicar se ve todo en una pantalla."
+    "version":  "0.6.0",
+    "code":  11,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.6.0/trafic-0.6.0.apk",
+    "sha256":  "dcbbc0d556870031a80e1e5c36b461c16db8af72e9c923e213e5cfb743e1a1dc",
+    "notes":  "Novedades: alias obligatorio y \u0027Publicado por\u0027, publicadores de confianza, crédito para ver los hot points (3 por día), preguntas a 30 m del hot point y canal de sugerencias con capturas."
 }
