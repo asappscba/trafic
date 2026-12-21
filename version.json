@@ -1,7 +1,7 @@
 {
-    "version":  "0.6.1",
-    "code":  12,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.6.1/trafic-0.6.1.apk",
-    "sha256":  "ea7796cd63b0edb08f9d2666dbd519a1b95436471efcbcdea7a6a1458bb31ac1",
-    "notes":  "Los colaboradores y publicadores de confianza pueden sacar de un toque los avisos de otros usuarios (pulgar abajo o \u0027ya no está\u0027)."
+    "version":  "0.7.0",
+    "code":  13,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.7.0/trafic-0.7.0.apk",
+    "sha256":  "fe31caecc624b9145ec6c92d0f24b94ef5398d94c0001d9af82c02b2bcd4e8ca",
+    "notes":  "Nuevo: panel de hot points en Administración (agregar, editar, borrar), modo Siempre/Automático/Apagado por horario, proponer hot points, y calificar mal a quien publica."
 }
