@@ -1,7 +1,7 @@
 {
-    "version":  "0.4.0",
-    "code":  6,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.4.0/trafic-0.4.0.apk",
-    "sha256":  "74aad342ec28b6ad29b2e3341a339c39fbebbc813a9868bca7463d09a0993b9c",
-    "notes":  "Nuevo: menú con tu perfil, modo claro y oscuro, ingreso con huella, switch de hot points y actualización automática. El mapa puede quedar rumbo arriba como un GPS."
+    "version":  "0.4.1",
+    "code":  7,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.4.1/trafic-0.4.1.apk",
+    "sha256":  "67e26552a8e6857dc1b19e1e3adb79c6f40c900e149a4ee303add9b4f1efe4d8",
+    "notes":  "Nuevo: tres lupas de zoom (chica, mediana y grande), botón de auto para centrar el mapa, y la huella ahora se pide solo al abrir la app de cero."
 }
