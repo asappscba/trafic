@@ -1,7 +1,7 @@
 {
-    "version":  "0.7.0",
-    "code":  13,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.7.0/trafic-0.7.0.apk",
-    "sha256":  "fe31caecc624b9145ec6c92d0f24b94ef5398d94c0001d9af82c02b2bcd4e8ca",
-    "notes":  "Nuevo: panel de hot points en Administración (agregar, editar, borrar), modo Siempre/Automático/Apagado por horario, proponer hot points, y calificar mal a quien publica."
+    "version":  "0.7.1",
+    "code":  14,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.7.1/trafic-0.7.1.apk",
+    "sha256":  "0dc74da932672b5895fab568596140aea70a0151cacff9f0b56f5c52b513bf22",
+    "notes":  "Dos botones flotantes abajo, mapa más fluido, eventos por distancia con filtro de 50 km, fichas y encabezado de colores, botones para eliminar y dar de baja, volumen de la alarma independiente del celu, avisos si la alarma está apagada o limitada, y alertas con tus avisos pasados 10 minutos."
 }
