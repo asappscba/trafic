@@ -1,7 +1,7 @@
 {
-    "version":  "0.8.0",
-    "code":  15,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.8.0/trafic-0.8.0.apk",
-    "sha256":  "025b0c8376fd4e4209693e7162ba3a0bf928f1f5acbb2da9c4a75f236dbb41d8",
-    "notes":  "Nuevo: compartí un lugar desde Google Maps con Trafic App y te muestra la ruta con los controles que hay en el camino, y un botón para ir con Google Maps."
+    "version":  "0.8.1",
+    "code":  16,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.8.1/trafic-0.8.1.apk",
+    "sha256":  "f35046587897d2b04c49ff6edc20a2bbb8c978503090b9f55f14ed617238272b",
+    "notes":  "Compartir desde Google Maps ahora usa la app que ya está abierta, lee mejor los lugares, muestra el nombre del destino y un pin más claro."
 }
