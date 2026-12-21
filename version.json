@@ -1,7 +1,7 @@
 {
-    "version":  "0.6.0",
-    "code":  11,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.6.0/trafic-0.6.0.apk",
-    "sha256":  "dcbbc0d556870031a80e1e5c36b461c16db8af72e9c923e213e5cfb743e1a1dc",
-    "notes":  "Novedades: alias obligatorio y \u0027Publicado por\u0027, publicadores de confianza, crédito para ver los hot points (3 por día), preguntas a 30 m del hot point y canal de sugerencias con capturas."
+    "version":  "0.6.1",
+    "code":  12,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.6.1/trafic-0.6.1.apk",
+    "sha256":  "ea7796cd63b0edb08f9d2666dbd519a1b95436471efcbcdea7a6a1458bb31ac1",
+    "notes":  "Los colaboradores y publicadores de confianza pueden sacar de un toque los avisos de otros usuarios (pulgar abajo o \u0027ya no está\u0027)."
 }
