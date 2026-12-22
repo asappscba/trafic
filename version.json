@@ -1,7 +1,7 @@
 {
-    "version":  "0.9.3",
-    "code":  21,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.9.3/trafic-0.9.3.apk",
-    "sha256":  "aed3094c1a38df4fa3c1aae3a1c6944b61aab059e0e9d3f2d1baa60673fd9147",
-    "notes":  "Nuevo interruptor en Configuración: mantener la pantalla prendida mientras Trafic App está al frente."
+    "version":  "0.10.0",
+    "code":  22,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.10.0/trafic-0.10.0.apk",
+    "sha256":  "7e0d345329cc695f5180644784c8e9015debea370f24c14bc79740363e797db8",
+    "notes":  "Nuevo botón SOS: 3 apretadas del botón Bluetooth mandan tu ubicación y audio cada 30 segundos y avisan por SMS a tus contactos. Cartel de la huella más limpio."
 }
