@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>SOS · Trafic App</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, Arial, sans-serif; background: #111; color: #fff; }
+  #cab { padding: 14px 16px; font-weight: 800; font-size: 20px; }
+  #cab.vivo { background: #b71c1c; }
+  #cab.fin { background: #37474f; }
+  #cab.prueba { background: #1565c0; }
+  #sub { padding: 8px 16px; font-size: 15px; color: #ddd; }
+  #mapa { height: 55vh; width: 100%; }
+  #abajo { padding: 12px 16px 30px; }
+  a.btn { display: inline-block; margin: 6px 8px 6px 0; padding: 12px 16px; border-radius: 10px;
+          background: #fff; color: #000; text-decoration: none; font-weight: 700; }
+  button { margin: 4px 6px 4px 0; padding: 10px 14px; border: 0; border-radius: 8px;
+           background: #333; color: #fff; font-size: 15px; }
+  h3 { margin: 18px 0 6px; }
+  #aviso { color: #ffb4a9; padding: 8px 16px; }
+  small { color: #aaa; }
+</style>
+</head>
+<body>
+<div id="cab">Cargando…</div>
+<div id="sub"></div>
+<div id="aviso"></div>
+<div id="mapa"></div>
+<div id="abajo">
+  <a class="btn" id="gmaps" target="_blank" rel="noopener">Abrir en Google Maps</a>
+  <h3>Audio</h3>
+  <div id="audios"><small>Sin audio todavía.</small></div>
+  <p><small>Se actualiza solo cada 10 segundos. Este aviso lo mandó una persona desde Trafic App
+  porque necesita ayuda. Si es una emergencia, llamá al 911 o a la policía.</small></p>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const PROYECTO = 'trafic-app-45ef8';
+const BASE = `https://firestore.googleapis.com/v1/projects/${PROYECTO}/databases/(default)/documents`;
+const id = new URLSearchParams(location.search).get('id');
+const $ = (x) => document.getElementById(x);
+
+const mapa = L.map('mapa').setView([-31.4201, -64.1888], 13);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19, attribution: '&copy; OpenStreetMap'
+}).addTo(mapa);
+let marcador = null, linea = null, centrado = false;
+
+const num = (v) => v && (v.doubleValue !== undefined ? v.doubleValue : Number(v.integerValue));
+const hora = (ms) => new Date(ms).toLocaleTimeString('es-AR', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+
+async function consultar(subcoleccion, orden, limite, campos) {
+  const q = { structuredQuery: {
+    from: [{ collectionId: subcoleccion }],
+    orderBy: [{ field: { fieldPath: orden }, direction: 'DESCENDING' }],
+    limit: limite } };
+  if (campos) q.structuredQuery.select = { fields: campos.map((f) => ({ fieldPath: f })) };
+  const r = await fetch(`${BASE}/sos/${id}:runQuery`, {
+    method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(q) });
+  if (!r.ok) throw new Error('consulta ' + r.status);
+  return (await r.json()).filter((x) => x.document).map((x) => x.document);
+}
+
+let ultimaCantAudios = -1;
+
+async function actualizar() {
+  try {
+    const r = await fetch(`${BASE}/sos/${id}`);
+    if (!r.ok) throw new Error(r.status === 404 ? 'No existe este aviso.' : 'No se pudo leer (' + r.status + ').');
+    const f = (await r.json()).fields || {};
+    const alias = (f.alias && f.alias.stringValue) || 'Un conductor';
+    const activo = f.activo && f.activo.booleanValue;
+    const prueba = f.prueba && f.prueba.booleanValue;
+    const falsa = f.falsaAlarma && f.falsaAlarma.booleanValue;
+    const cab = $('cab');
+    cab.className = prueba ? 'prueba' : (activo ? 'vivo' : 'fin');
+    cab.textContent = prueba ? `PRUEBA · ${alias}` : (activo ? `SOS ACTIVO · ${alias}` : (falsa ? `Falsa alarma · ${alias}` : `SOS terminado · ${alias}`));
+    const ult = f.ultimaMs ? num(f.ultimaMs) : null;
+    $('sub').textContent = ult ? `Última ubicación: ${hora(ult)}` : 'Esperando la ubicación…';
+    $('aviso').textContent = '';
+
+    const puntos = (await consultar('pos', 'ms', 200)).reverse().map((d) => ({
+      lat: num(d.fields.lat), lng: num(d.fields.lng), ms: num(d.fields.ms) }));
+    if (puntos.length) {
+      const ll = puntos.map((p) => [p.lat, p.lng]);
+      const u = ll[ll.length - 1];
+      if (!marcador) marcador = L.circleMarker(u, { radius: 11, color: '#fff', weight: 3, fillColor: '#d32f2f', fillOpacity: 1 }).addTo(mapa);
+      else marcador.setLatLng(u);
+      if (linea) linea.setLatLngs(ll); else linea = L.polyline(ll, { color: '#ff5252', weight: 4 }).addTo(mapa);
+      if (!centrado) { mapa.setView(u, 16); centrado = true; } else if (activo) mapa.panTo(u);
+      $('gmaps').href = `https://maps.google.com/?q=${u[0]},${u[1]}`;
+    }
+
+    const audios = (await consultar('audio', 'n', 60, ['n', 'ms'])).reverse();
+    if (audios.length !== ultimaCantAudios) {
+      ultimaCantAudios = audios.length;
+      const caja = $('audios');
+      caja.innerHTML = '';
+      if (!audios.length) { caja.innerHTML = '<small>Sin audio todavía.</small>'; }
+      else {
+        const todo = document.createElement('button');
+        todo.textContent = '▶ Escuchar todo seguido';
+        todo.onclick = () => reproducirTodo(audios);
+        caja.appendChild(todo);
+        audios.forEach((a) => {
+          const b = document.createElement('button');
+          b.textContent = `▶ ${hora(num(a.fields.ms))}`;
+          b.onclick = () => reproducir(a.name);
+          caja.appendChild(b);
+        });
+      }
+    }
+  } catch (e) {
+    $('aviso').textContent = String(e.message || e);
+  }
+}
+
+let sonando = null;
+async function reproducir(nombre) {
+  const r = await fetch(`https://firestore.googleapis.com/v1/${nombre}`);
+  const d = await r.json();
+  if (sonando) sonando.pause();
+  sonando = new Audio('data:audio/mp4;base64,' + d.fields.b64.stringValue);
+  await sonando.play();
+  return new Promise((ok) => { sonando.onended = ok; sonando.onerror = ok; });
+}
+async function reproducirTodo(lista) {
+  for (const a of lista) await reproducir(a.name);
+}
+
+if (!id) { $('cab').textContent = 'Falta el código del aviso.'; }
+else { actualizar(); setInterval(actualizar, 10000); }
+</script>
+</body>
+</html>
