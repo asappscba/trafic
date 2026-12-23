@@ -1,7 +1,7 @@
 {
-    "version":  "0.12.1",
-    "code":  27,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.12.1/trafic-0.12.1.apk",
-    "sha256":  "e95934c4416cd3dc50cd7e763b081859c081645ac21aaababbb0417f285352f6",
-    "notes":  "Las preguntas de hot point y ¿sigue activo? se cierran solas a los 15 segundos, con una barra que muestra el tiempo que queda."
+    "version":  "0.12.2",
+    "code":  28,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.12.2/trafic-0.12.2.apk",
+    "sha256":  "7379ccc03315b36d34d5450240d5da49bdd8490698d69b39e72059622b4bcc21",
+    "notes":  "Todos ven los hot points. En el descanso del modo automático (de 1:00 a 6:30) se ven transparentes."
 }
