@@ -1,7 +1,7 @@
 {
-    "version":  "0.12.2",
-    "code":  28,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.12.2/trafic-0.12.2.apk",
-    "sha256":  "7379ccc03315b36d34d5450240d5da49bdd8490698d69b39e72059622b4bcc21",
-    "notes":  "Todos ven los hot points. En el descanso del modo automático (de 1:00 a 6:30) se ven transparentes."
+    "version":  "0.12.3",
+    "code":  29,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.12.3/trafic-0.12.3.apk",
+    "sha256":  "caffed95087577276e298c7a2ca8c28fb0ff2da35cd850b1a161a915031d1cc8",
+    "notes":  "Elegí a qué altura de la pantalla sale el aviso sobre Maps o Uber (arriba, al medio o abajo), con botón aparte para probarlo."
 }
