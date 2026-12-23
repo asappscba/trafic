@@ -1,7 +1,7 @@
 {
-    "version":  "0.11.1",
-    "code":  25,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.11.1/trafic-0.11.1.apk",
-    "sha256":  "b94a1af7a5691a57f026defbebe548420a3884ccd14e54c9fcca5301429233a2",
-    "notes":  "El cartel sobre Maps suena más fuerte y agudo, y la prueba del botón NO ahora responde."
+    "version":  "0.12.0",
+    "code":  26,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.12.0/trafic-0.12.0.apk",
+    "sha256":  "cf8642acd774913e04cdb8cb7e120b2c1562755d28fe7bba1f3c12ce06db1772",
+    "notes":  "Tres tipos de mapa (Calles, Limpio, Satélite) en Configuración. Hot points automáticos desde las 6:30."
 }
