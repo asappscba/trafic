@@ -1,7 +1,7 @@
 {
-    "version":  "0.11.0",
-    "code":  24,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.11.0/trafic-0.11.0.apk",
-    "sha256":  "9559eff37ade76e8613f7e82612e525002a75ef6df2313a7724de118e509fc13",
-    "notes":  "Las preguntas salen en un cartel sobre Maps o Uber (activalo en Configuración, Hot points). Hot points más chicos al alejar y en naranja si el control no está confirmado. El aviso de publicado se va solo."
+    "version":  "0.11.1",
+    "code":  25,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.11.1/trafic-0.11.1.apk",
+    "sha256":  "b94a1af7a5691a57f026defbebe548420a3884ccd14e54c9fcca5301429233a2",
+    "notes":  "El cartel sobre Maps suena más fuerte y agudo, y la prueba del botón NO ahora responde."
 }
