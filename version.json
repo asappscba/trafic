@@ -1,7 +1,7 @@
 {
-    "version":  "0.10.1",
-    "code":  23,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.10.1/trafic-0.10.1.apk",
-    "sha256":  "27e3a9997969b2cbb1630d95798091a82c440310dcc90fa3c99796ce848e79fc",
-    "notes":  "Los hot points se marcan en el mapa, con domicilio automático y nombre propio."
+    "version":  "0.11.0",
+    "code":  24,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.11.0/trafic-0.11.0.apk",
+    "sha256":  "9559eff37ade76e8613f7e82612e525002a75ef6df2313a7724de118e509fc13",
+    "notes":  "Las preguntas salen en un cartel sobre Maps o Uber (activalo en Configuración, Hot points). Hot points más chicos al alejar y en naranja si el control no está confirmado. El aviso de publicado se va solo."
 }
