@@ -1,7 +1,7 @@
 {
-    "version":  "0.12.0",
-    "code":  26,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.12.0/trafic-0.12.0.apk",
-    "sha256":  "cf8642acd774913e04cdb8cb7e120b2c1562755d28fe7bba1f3c12ce06db1772",
-    "notes":  "Tres tipos de mapa (Calles, Limpio, Satélite) en Configuración. Hot points automáticos desde las 6:30."
+    "version":  "0.12.1",
+    "code":  27,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.12.1/trafic-0.12.1.apk",
+    "sha256":  "e95934c4416cd3dc50cd7e763b081859c081645ac21aaababbb0417f285352f6",
+    "notes":  "Las preguntas de hot point y ¿sigue activo? se cierran solas a los 15 segundos, con una barra que muestra el tiempo que queda."
 }
