@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halcones · Descargar la app</title>
+<meta name="description" content="Halcones: la app de los conductores de Córdoba para avisarse en el mapa. Descargala para Android.">
+<meta property="og:title" content="Halcones · Descargar la app">
+<meta property="og:description" content="Los conductores de Córdoba se avisan en el mapa. Para Android.">
+<meta property="og:image" content="https://halconesapp.com/logo.png">
+<meta property="og:url" content="https://halconesapp.com/">
+<meta name="theme-color" content="#1B2230">
+<link rel="icon" href="logo.png">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#1B2230;color:#fff;font:18px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  main{max-width:520px;margin:0 auto;padding:32px 20px 48px;text-align:center}
+  img{width:150px;height:150px;border-radius:32px}
+  h1{font-size:40px;margin:16px 0 4px;color:#F0BD47;letter-spacing:2px}
+  p.lema{margin:0 0 28px;font-size:20px}
+  a.boton{display:block;background:#F0BD47;color:#1B2230;text-decoration:none;font-weight:800;font-size:24px;padding:20px;border-radius:18px}
+  .dato{color:#aeb8cc;font-size:15px;margin:10px 0 32px;min-height:22px}
+  section{background:#252F42;border-radius:18px;padding:20px;text-align:left;margin-bottom:18px}
+  h2{margin:0 0 12px;font-size:21px;color:#F0BD47}
+  ol,ul{margin:0;padding-left:22px}
+  li{margin-bottom:10px}
+  footer{color:#aeb8cc;font-size:14px;margin-top:24px}
+</style>
+</head>
+<body>
+<main>
+  <img src="logo.png" alt="Logo de Halcones: un pin con pico y alas de halcón">
+  <h1>HALCONES</h1>
+  <p class="lema">Los conductores de Córdoba se avisan en el mapa.</p>
+
+  <a class="boton" id="descargar" href="https://github.com/asappscba/trafic/releases/latest">Descargar para Android</a>
+  <div class="dato" id="version"></div>
+
+  <section>
+    <h2>Cómo instalarla</h2>
+    <ol>
+      <li>Tocá <b>Descargar para Android</b> desde tu celular.</li>
+      <li>Cuando termine, abrí el archivo que bajó.</li>
+      <li>Si el celu pide permiso, tocá <b>Ajustes</b> y activá <b>Permitir desde esta fuente</b>. Volvé atrás.</li>
+      <li>Tocá <b>Instalar</b>. Si aparece un aviso de Play Protect, tocá <b>Más detalles</b> y después <b>Instalar de todas formas</b>.</li>
+      <li>Abrila, entrá con tu cuenta de Google, elegí tu alias y permití la ubicación.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Qué hace</h2>
+    <ul>
+      <li>Muestra en el mapa los avisos de otros conductores.</li>
+      <li>Te alerta con sonido y voz al acercarte.</li>
+      <li>Publicás un aviso con un toque.</li>
+    </ul>
+  </section>
+
+  <footer>Solo para Android. Las actualizaciones te avisan desde la misma app.<br>Usala con el auto detenido o con un toque, sin distraerte.</footer>
+</main>
+<script>
+  // El botón apunta siempre a la última versión publicada.
+  fetch('version.json?t=' + Date.now())
+    .then(function (r) { return r.json(); })
+    .then(function (v) {
+      document.getElementById('descargar').href = v.apk;
+      document.getElementById('version').textContent = 'Versión ' + v.version;
+    })
+    .catch(function () {});
+</script>
+</body>
+</html>
