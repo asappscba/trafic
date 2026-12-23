@@ -1,7 +1,7 @@
 {
-    "version":  "0.12.3",
-    "code":  29,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.12.3/trafic-0.12.3.apk",
-    "sha256":  "caffed95087577276e298c7a2ca8c28fb0ff2da35cd850b1a161a915031d1cc8",
-    "notes":  "Elegí a qué altura de la pantalla sale el aviso sobre Maps o Uber (arriba, al medio o abajo), con botón aparte para probarlo."
+    "version":  "0.13.0",
+    "code":  30,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.13.0/trafic-0.13.0.apk",
+    "sha256":  "8eafd1eb3573d2fdeb02e99818986a04e5091d12237df232f36544e11f41cc76",
+    "notes":  "La app ahora se llama Halcones y tiene logo nuevo."
 }
