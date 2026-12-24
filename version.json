@@ -1,7 +1,7 @@
 {
-    "version":  "0.13.0",
-    "code":  30,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.13.0/trafic-0.13.0.apk",
-    "sha256":  "8eafd1eb3573d2fdeb02e99818986a04e5091d12237df232f36544e11f41cc76",
-    "notes":  "La app ahora se llama Halcones y tiene logo nuevo."
+    "version":  "0.14.0",
+    "code":  31,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.14.0/trafic-0.14.0.apk",
+    "sha256":  "f6c4b988323cccd65b922f2965e33c8d7c761b09cfe4a3d4053333330b284801",
+    "notes":  "Halcones: menú Activaciones con todos los permisos y firma propia. Para instalar esta versión hay que desinstalar la anterior y bajarla de halconesapp.com."
 }
