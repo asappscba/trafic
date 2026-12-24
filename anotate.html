@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halcones · Anotate para probar la app</title>
+<meta name="description" content="Anotate para probar Halcones, la app de los conductores de Córdoba.">
+<meta property="og:title" content="Halcones · Anotate para probar la app">
+<meta property="og:description" content="Buscamos conductores de Córdoba para probarla antes que nadie.">
+<meta property="og:image" content="https://halconesapp.com/logo.png">
+<meta name="theme-color" content="#1B2230">
+<link rel="icon" href="logo.png">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#1B2230;color:#fff;font:18px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  main{max-width:520px;margin:0 auto;padding:24px 20px 48px}
+  header{text-align:center;margin-bottom:22px}
+  header img{width:110px;height:110px;border-radius:24px}
+  h1{font-size:28px;margin:12px 0 6px;color:#F0BD47}
+  label.campo,legend{display:block;font-weight:700;margin:0 0 6px}
+  .bloque{margin:0 0 20px;border:0;padding:0}
+  .ayuda{color:#aeb8cc;font-size:14px;margin:4px 0 0}
+  input[type=text],input[type=tel],input[type=number]{width:100%;font-size:19px;padding:14px;border-radius:12px;border:2px solid #3a4761;background:#252F42;color:#fff}
+  .opcion{display:flex;gap:12px;align-items:center;background:#252F42;border-radius:12px;padding:14px;margin-bottom:8px}
+  .opcion input{width:22px;height:22px;accent-color:#F0BD47;flex:none}
+  button{width:100%;background:#F0BD47;color:#1B2230;border:0;font-weight:800;font-size:22px;padding:18px;border-radius:16px}
+  button:disabled{opacity:.5}
+  #aviso{margin-top:14px;text-align:center;font-weight:700;min-height:24px;color:#ff8a80}
+  #listo{display:none;text-align:center;background:#252F42;border-radius:18px;padding:26px}
+  .trampa{position:absolute;left:-9999px}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="logo.png" alt="Logo de Halcones">
+    <h1>Anotate para probar Halcones</h1>
+    <div>La app para que los conductores de Córdoba se avisen en el mapa. Solo para celulares Android.</div>
+  </header>
+
+  <form id="form" novalidate>
+    <div class="bloque">
+      <label class="campo" for="nombre">Tu nombre de pila</label>
+      <input type="text" id="nombre" maxlength="30" autocomplete="given-name">
+    </div>
+    <div class="bloque">
+      <label class="campo" for="edad">Edad</label>
+      <input type="number" id="edad" min="18" max="90" inputmode="numeric">
+    </div>
+    <div class="bloque">
+      <label class="campo" for="celu">Tu celular (WhatsApp)</label>
+      <input type="tel" id="celu" inputmode="numeric" autocomplete="tel-national" placeholder="3511234567">
+      <p class="ayuda">Característica y número, sin el 0 y sin el 15.</p>
+    </div>
+    <div class="bloque">
+      <label class="campo" for="modelo">Marca y modelo del celu</label>
+      <input type="text" id="modelo" maxlength="60" placeholder="Ej.: Samsung A14">
+    </div>
+
+    <fieldset class="bloque">
+      <legend>¿En qué horarios trabajás?</legend>
+      <label class="opcion"><input type="checkbox" name="horario" value="Mañana"> Mañana</label>
+      <label class="opcion"><input type="checkbox" name="horario" value="Tarde"> Tarde</label>
+      <label class="opcion"><input type="checkbox" name="horario" value="Noche"> Noche</label>
+      <label class="opcion"><input type="checkbox" name="horario" value="Madrugada"> Madrugada</label>
+    </fieldset>
+
+    <fieldset class="bloque">
+      <legend>¿Qué hacés?</legend>
+      <label class="opcion"><input type="radio" name="tipo" value="Taxi o Remis"> Taxi o Remis</label>
+      <label class="opcion"><input type="radio" name="tipo" value="Taxi o Remis y Apps"> Taxi o Remis y Apps</label>
+      <label class="opcion"><input type="radio" name="tipo" value="Apps"> Apps</label>
+      <label class="opcion"><input type="radio" name="tipo" value="Solo evitar ITV"> Solo quiero evitar la ITV</label>
+    </fieldset>
+
+    <input class="trampa" type="text" id="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+    <button id="enviar" type="submit">Anotarme</button>
+    <div id="aviso" role="alert"></div>
+    <p class="ayuda">Tus datos se usan solo para organizar la prueba de Halcones y no se comparten. Si querés que los borremos, pedilo por el mismo WhatsApp por el que te contactemos.</p>
+  </form>
+
+  <div id="listo">
+    <h1>¡Listo, quedaste anotado!</h1>
+    <p>Si salís elegido para la prueba, te escribimos por WhatsApp.</p>
+  </div>
+</main>
+<script>
+  var BASE = 'projects/trafic-app-45ef8/databases/(default)/documents';
+  var $ = function (id) { return document.getElementById(id); };
+  var texto = function (v) { return { stringValue: v }; };
+
+  function idNuevo() {
+    var b = new Uint8Array(15);
+    crypto.getRandomValues(b);
+    return Array.from(b, function (x) { return ('0' + x.toString(16)).slice(-2); }).join('');
+  }
+
+  $('form').addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var nombre = $('nombre').value.trim();
+    var edad = parseInt($('edad').value, 10);
+    var celu = $('celu').value.replace(/\D/g, '');
+    var modelo = $('modelo').value.trim();
+    var horarios = Array.from(document.querySelectorAll('input[name=horario]:checked'), function (c) { return c.value; });
+    var tipo = document.querySelector('input[name=tipo]:checked');
+
+    var falta = !nombre ? 'Escribí tu nombre.'
+      : !(edad >= 18 && edad <= 90) ? 'Poné tu edad (desde 18 años).'
+      : celu.length !== 10 ? 'El celular tiene que tener 10 números, sin 0 ni 15.'
+      : !modelo ? 'Escribí la marca y modelo del celu.'
+      : !horarios.length ? 'Elegí al menos un horario.'
+      : !tipo ? 'Elegí qué hacés.' : '';
+    $('aviso').textContent = falta;
+    if (falta || $('web').value) return;
+
+    $('enviar').disabled = true;
+    var cuerpo = {
+      writes: [{
+        update: {
+          name: BASE + '/inscripciones/' + idNuevo(),
+          fields: {
+            nombre: texto(nombre),
+            edad: { integerValue: String(edad) },
+            celu: texto(celu),
+            modelo: texto(modelo),
+            horarios: { arrayValue: { values: horarios.map(texto) } },
+            tipo: texto(tipo.value)
+          }
+        },
+        currentDocument: { exists: false },
+        updateTransforms: [{ fieldPath: 'hora', setToServerValue: 'REQUEST_TIME' }]
+      }]
+    };
+    fetch('https://firestore.googleapis.com/v1/' + BASE + ':commit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(cuerpo)
+    }).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      $('form').style.display = 'none';
+      $('listo').style.display = 'block';
+      window.scrollTo(0, 0);
+    }).catch(function () {
+      $('enviar').disabled = false;
+      $('aviso').textContent = 'No se pudo enviar. Revisá la conexión y probá de nuevo.';
+    });
+  });
+</script>
+</body>
+</html>
