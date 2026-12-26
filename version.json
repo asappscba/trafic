@@ -1,7 +1,7 @@
 {
-    "version":  "0.15.2",
-    "code":  35,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.15.2/trafic-0.15.2.apk",
-    "sha256":  "34632772d9e06c0fe18fc467de8b47ccad190b7835d9b989ad0bab3d353909e0",
-    "notes":  "Colaboradores, confiables e informantes aceptan las condiciones de su rol. Privacidad y terminos en halconesapp.com."
+    "version":  "0.15.3",
+    "code":  36,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.15.3/trafic-0.15.3.apk",
+    "sha256":  "8631ffbed27ccbedac7eca5f32b1a27f7f761172f691a490287d08649a25fb77",
+    "notes":  "El boton de menu ahora es el halcon."
 }
