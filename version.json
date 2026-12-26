@@ -1,7 +1,7 @@
 {
-    "version":  "0.14.1",
-    "code":  32,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.14.1/trafic-0.14.1.apk",
-    "sha256":  "b86422afebdcfb82de90c8d90a4409099cc416b583b1661bce7ebf1bff205e26",
-    "notes":  "Nuevo: elegí tu puntero en Configuración (círculo, flecha, auto o halcón)."
+    "version":  "0.15.0",
+    "code":  33,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.15.0/trafic-0.15.0.apk",
+    "sha256":  "1a752f49628e8169b85a300cb3d84a5a4f931efdc722d48106f0bac2516462ed",
+    "notes":  "Nuevo: autoencendido. Halcones se abre sola al subir al auto (por Bluetooth o movimiento). Activalo en Configuración."
 }
