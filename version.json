@@ -1,7 +1,7 @@
 {
-    "version":  "0.14.0",
-    "code":  31,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.14.0/trafic-0.14.0.apk",
-    "sha256":  "f6c4b988323cccd65b922f2965e33c8d7c761b09cfe4a3d4053333330b284801",
-    "notes":  "Halcones: menú Activaciones con todos los permisos y firma propia. Para instalar esta versión hay que desinstalar la anterior y bajarla de halconesapp.com."
+    "version":  "0.14.1",
+    "code":  32,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.14.1/trafic-0.14.1.apk",
+    "sha256":  "b86422afebdcfb82de90c8d90a4409099cc416b583b1661bce7ebf1bff205e26",
+    "notes":  "Nuevo: elegí tu puntero en Configuración (círculo, flecha, auto o halcón)."
 }
