@@ -1,7 +1,7 @@
 {
-    "version":  "0.15.1",
-    "code":  34,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.15.1/trafic-0.15.1.apk",
-    "sha256":  "c38f9c38fbe42d0be8c2211b981a37ee62044385e7daa7b6c972ab82d09bcbc8",
-    "notes":  "Nuevo logo de Halcones y nueva pantalla de inicio."
+    "version":  "0.15.2",
+    "code":  35,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.15.2/trafic-0.15.2.apk",
+    "sha256":  "34632772d9e06c0fe18fc467de8b47ccad190b7835d9b989ad0bab3d353909e0",
+    "notes":  "Colaboradores, confiables e informantes aceptan las condiciones de su rol. Privacidad y terminos en halconesapp.com."
 }
