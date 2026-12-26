@@ -1,7 +1,7 @@
 {
-    "version":  "0.15.0",
-    "code":  33,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.15.0/trafic-0.15.0.apk",
-    "sha256":  "1a752f49628e8169b85a300cb3d84a5a4f931efdc722d48106f0bac2516462ed",
-    "notes":  "Nuevo: autoencendido. Halcones se abre sola al subir al auto (por Bluetooth o movimiento). Activalo en Configuración."
+    "version":  "0.15.1",
+    "code":  34,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.15.1/trafic-0.15.1.apk",
+    "sha256":  "c38f9c38fbe42d0be8c2211b981a37ee62044385e7daa7b6c972ab82d09bcbc8",
+    "notes":  "Nuevo logo de Halcones y nueva pantalla de inicio."
 }
