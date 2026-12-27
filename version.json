@@ -1,7 +1,7 @@
 {
-    "version":  "0.16.0",
-    "code":  38,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.16.0/trafic-0.16.0.apk",
-    "sha256":  "d98b1c4fe023b52b26a9b3d9ba254b253ecdfc5854c7b90c361a520cb43ce116",
-    "notes":  "Nuevo: ¿A dónde vas? Decí la dirección y mirá caminos alternativos."
+    "version":  "0.16.1",
+    "code":  39,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.16.1/trafic-0.16.1.apk",
+    "sha256":  "a13ebf6e4c50c6b6f059e0bce8d3a69ee38cf3375b6fe3f7410eab980e7547a1",
+    "notes":  "Mejoras en la pantalla del mapa."
 }
