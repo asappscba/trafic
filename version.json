@@ -1,7 +1,7 @@
 {
-    "version":  "0.15.3",
-    "code":  36,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.15.3/trafic-0.15.3.apk",
-    "sha256":  "8631ffbed27ccbedac7eca5f32b1a27f7f761172f691a490287d08649a25fb77",
-    "notes":  "El boton de menu ahora es el halcon."
+    "version":  "0.15.4",
+    "code":  37,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.15.4/trafic-0.15.4.apk",
+    "sha256":  "161f753e17ce184a6d6d167661b69c5004f25e042684449dcf42c9aef58a5752",
+    "notes":  "Panel de informante con el mapa mas grande y categorias en desplegable."
 }
