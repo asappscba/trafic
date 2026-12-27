@@ -1,7 +1,7 @@
 {
-    "version":  "0.15.4",
-    "code":  37,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.15.4/trafic-0.15.4.apk",
-    "sha256":  "161f753e17ce184a6d6d167661b69c5004f25e042684449dcf42c9aef58a5752",
-    "notes":  "Panel de informante con el mapa mas grande y categorias en desplegable."
+    "version":  "0.16.0",
+    "code":  38,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.16.0/trafic-0.16.0.apk",
+    "sha256":  "d98b1c4fe023b52b26a9b3d9ba254b253ecdfc5854c7b90c361a520cb43ce116",
+    "notes":  "Nuevo: ¿A dónde vas? Decí la dirección y mirá caminos alternativos."
 }
