@@ -1,7 +1,7 @@
 {
-    "version":  "0.16.3",
-    "code":  41,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.16.3/trafic-0.16.3.apk",
-    "sha256":  "55e99da47e2d241f02ee6cb51e7cd6fbe896c871d92083753b2332458cb556e4",
-    "notes":  "Mejoras en la pantalla de ingreso."
+    "version":  "0.16.4",
+    "code":  42,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.16.4/trafic-0.16.4.apk",
+    "sha256":  "4b21775e63f04511f939d32fe762076de1562f5164e701c4197ecac028bc0274",
+    "notes":  "Mejora en las preguntas cuando la pantalla está bloqueada: ya no descuentan de tu cupo."
 }
