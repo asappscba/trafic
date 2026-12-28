@@ -1,7 +1,7 @@
 {
-    "version":  "0.16.1",
-    "code":  39,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.16.1/trafic-0.16.1.apk",
-    "sha256":  "a13ebf6e4c50c6b6f059e0bce8d3a69ee38cf3375b6fe3f7410eab980e7547a1",
-    "notes":  "Mejoras en la pantalla del mapa."
+    "version":  "0.16.2",
+    "code":  40,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.16.2/trafic-0.16.2.apk",
+    "sha256":  "6d3dfddc1ad03221b658778e735c73886b8d7a9adfbb4e624ae2858aa780fd06",
+    "notes":  "Nueva pantalla de inicio."
 }
