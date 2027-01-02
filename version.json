@@ -1,7 +1,7 @@
 {
-    "version":  "0.16.4",
-    "code":  42,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.16.4/trafic-0.16.4.apk",
-    "sha256":  "4b21775e63f04511f939d32fe762076de1562f5164e701c4197ecac028bc0274",
-    "notes":  "Mejora en las preguntas cuando la pantalla está bloqueada: ya no descuentan de tu cupo."
+    "version":  "0.16.5",
+    "code":  43,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.16.5/trafic-0.16.5.apk",
+    "sha256":  "8861aae56e66c40235ecf13eb6a37d4090e84ffcee0ab533cfa544c03994a45e",
+    "notes":  "Nuevo contador de créditos en el mapa: colaborá contestando para seguir viendo la info de los puntos."
 }
