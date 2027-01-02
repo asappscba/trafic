@@ -1,7 +1,7 @@
 {
-    "version":  "0.16.5",
-    "code":  43,
-    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.16.5/trafic-0.16.5.apk",
-    "sha256":  "8861aae56e66c40235ecf13eb6a37d4090e84ffcee0ab533cfa544c03994a45e",
-    "notes":  "Nuevo contador de créditos en el mapa: colaborá contestando para seguir viendo la info de los puntos."
+    "version":  "0.16.6",
+    "code":  44,
+    "apk":  "https://github.com/asappscba/trafic/releases/download/v0.16.6/trafic-0.16.6.apk",
+    "sha256":  "4a0a7b79aab6f8856ea0d4b09bda3bff408f62da0f4a3b60a709ce44b902781e",
+    "notes":  "Ajustes menores."
 }
